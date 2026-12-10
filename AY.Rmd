@@ -5,7 +5,7 @@ links:
   - label: Twitter
     url: "https://twitter.com/arthurhcyip"
   - label: LinkedIn
-    url: "https://linkedin.com/"
+    url: "https://www.linkedin.com/in/arthurhcyip/"
   - label: GoogleScholar
     url: "http://scholar.google.com/citations?user=ulekXAoAAAAJ"
   - label: ORCID
