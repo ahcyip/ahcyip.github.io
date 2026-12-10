@@ -10,16 +10,10 @@ links:
     url: "http://scholar.google.com/citations?user=ulekXAoAAAAJ"
   - label: ORCID
     url: "https://orcid.org/0000-0001-5610-6507"
-  - label: StackOverflow
-    url: "http://"
   - label: GitHub
     url: "https://github.com/ahcyip"
   - label: Email
     url: "mailto:arthurhc.yip@gmail.com"
-  - label: Resume
-    url: "http://github.com/ahcyip/resume.pdf"
-  - label: CV
-    url: "http://github.com/ahcyip/cv.pdf"
 
 output:
   postcards::trestles
