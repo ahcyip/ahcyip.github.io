@@ -21,7 +21,7 @@ output:
  
 ## Bio
 
-Arthur Yip analyses and simulates transportation and energy systems at the National Renewable Energy Laboratory (NREL) as a Postdoctoral Researcher. He focuses on modelling consumer choice, engineering design, and government policy decisions in transportation energy and automotive markets. His research typically fits in the emergent field of macro-energy systems.
+Arthur Yip analyses and simulates transportation and energy systems at the National Renewable Energy Laboratory (NREL) as an Engineer/Researcher. He focuses on modelling consumer choice, engineering design, and government policy decisions in transportation energy and automotive markets. His research typically fits in the emergent field of macro-energy systems.
 
 ## Education
 
@@ -40,7 +40,7 @@ B.A.Sc. in Chemical Engineering (Co-op) | 2007 - 2012
 
 ## Experience
 
-**National Renewable Energy Laboratory** | Postdoctoral Researcher | 2020 - present
+**National Renewable Energy Laboratory** | Engineer/Researcher | 2020 - present
 
 **Breakthrough Institute** | Energy Systems Engineer | 2014 - 2015
 
